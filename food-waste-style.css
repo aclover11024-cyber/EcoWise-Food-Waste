@@ -37,3 +37,16 @@
 .food-message {
 	font-weight: bold;
 }
+/* Pledge form: pale green box like the cards */
+.food-form {
+	background-color: #ECF7DF;
+	border: 2px solid #97BE8E;
+	border-radius: 20px;
+	padding: 25px;
+}
+
+/* Green outline when the user clicks into an input box */
+.food-form .form-control:focus {
+	border-color: #245C48;
+	box-shadow: 0 0 0 3px #97BE8E;
+}
