@@ -3,14 +3,15 @@
     <head>
 	<meta charset="UTF-8">
     <meta name="author" content="Aye Thein Thein Moe">
-	<meta name="viewport" content="width=device-width, initial-scaled=1.0">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EcoWise - Food Waste</title>
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-		<link rel="stylesheet" href="style.Css">
+		<link rel="stylesheet" href="style.css">
+		<link rel="stylesheet" href="food-waste-style.css">
     </head>
 <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-    <a class="navbar-brand"  href="#">EcoWise</a>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">  
+    <a class="navbar-brand"  href="index.html">EcoWise</a>
     <a class="nav-link me-3" href="index.html">Home</a>
     <a class="nav-link me-3" href="recycle-and-reuse.html">Recycling</a>
     <a class="nav-link me-3" href="food-waste.html">Food Waste</a>
@@ -22,41 +23,41 @@
     <p>Save food, save money, save our planet.</p>
     <div class="row">
     <div class="col-md-6">
-    <h2 class="mt-5">What is Food Waste?</h2>
+    <h2 class="mt-5 food-heading">What is Food Waste?</h2>
     <p>Food waste happens when edible food is thrown away instead of being eaten.</p>
      </div>
     <div class="col-md-6">
-    <img src="images/foodwaste.jpeg" alt="A large pile of discarded fruits, vegetables and bread in a waste container" class="img-fluid food-waste-image">
+    <img src="images/foodwaste-attm.jpg" alt="A large pile of discarded fruits, vegetables and bread in a waste container" class="img-fluid food-image">
    </div>
     </div>
-    <h2 class="mt-5 mb-3">How to Reduce Food Waste</h2>
+    <h2 class="mt-5 mb-3 food-heading">How to Reduce Food Waste</h2>
    <div class="row">
     <div class="col-md-4">
-    <div class="card" style="width: 18rem;">
+    <div class="card food-card" >
     <div class="card-body">
-    <h3 class="card-title">Plan Meals</h3>
+    <h3 class="card-title food-card-title">Plan Meals</h3>
     <p class="card-text">Buy only what you need.</p>
      </div>
      </div>
      </div>
      <div class="col-md-4">
-     <div class="card" style="width: 18rem;"> 
+     <div class="card food-card"> 
      <div class="card-body">
-    <h4 class="card-title">Store Food</h4>
+    <h3 class="card-title food-card-title">Store Food</h3>
     <p class="card-text">Keep food fresh for longer.</p>
     </div>
     </div>
     </div>
    <div class="col-md-4">
-    <div class="card" style="width: 18rem;">
+    <div class="card food-card">
    <div class="card-body">
-    <h5 class="card-title">Use Leftovers</h5>
+    <h3 class="card-title food-card-title">Use Leftovers</h3>
     <p class="card-text">Turn leftovers into new meals.</p>
     </div>
     </div>
     </div>
     </div>
-	<h2 class="mt-5 mb-3">My Food Waste Reduction Checklist</h2>
+	<h2 class="mt-5 mb-3 food-heading">My Food Waste Reduction Checklist</h2>
 	<div class="form-check mb-3">
 	<input class="form-check-input" type="checkbox" id="planMeals">
 	<label class="form-check-label" for="planMeals">Plan meals before shopping</label>
@@ -78,7 +79,7 @@
     <label class="form-check-label" for="avoidWaste">Avoid buying unnecessary food</label>
 	</div>
 	<p>Completed: <span id="progressCount">0</span></p>
-	<div class="progress mt-3" style="height: 20px;">
+	<div class="progress mt-3 food-progress">
     <div class="progress-bar bg-success"
          id="progressBar"
          style="width: 0%;"></div>
@@ -86,9 +87,9 @@
 	<button type="button" id="resetBtn" class="btn btn-danger mt-3">
     Reset Checklist
 	</button>
-	<p id="completionMessage" class="text-success mt-3"></p>
+	<p id="completionMessage" class="text-success mt-3 food-message"></p>
 	
-   <a href="ecoquiz.html" class="btn btn-success mt-4 d-block mx-auto text-center" style="width: fit-content;">Take the Eco Quiz</a>
+   <a href="ecoquiz.html" class="btn btn-success mt-4 d-block mx-auto" style="width: fit-content;">Take the Eco Quiz</a>
     </div>
     </main>
     <footer class="text-center mt-5 p-3">

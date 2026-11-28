@@ -1,0 +1,39 @@
+/* Green headings */
+.food-heading {
+	color: #245C48;
+	font-weight: bold;
+}
+
+/* Rounded corners on the picture */
+.food-image {
+	border-radius: 20px;
+}
+
+/* Tip cards: pale green box with a green border */
+.food-card {
+	background-color: #ECF7DF;
+	border: 2px solid #97BE8E;
+	border-radius: 20px;
+	margin-bottom: 20px;
+}
+
+/* Card changes colour when the mouse is over it */
+.food-card:hover {
+	background-color: #D4EDC9;
+}
+
+/* Card titles in green */
+.food-card-title {
+	color: #245C48;
+	font-weight: bold;
+}
+
+/* Height of the progress bar */
+.food-progress {
+	height: 20px;
+}
+
+/* Message when all boxes are ticked */
+.food-message {
+	font-weight: bold;
+}
