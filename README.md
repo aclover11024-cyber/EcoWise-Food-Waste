@@ -18,6 +18,5 @@ HTML, CSS, JavaScript and Bootstrap 5, written in Notepad++
 ## Testing
 - W3C HTML validator: no errors
 - W3C CSS validator: no errors
-- Lighthouse: Performance 100, Accessibility 100, Best Practices 96, SEO 91# EcoWise-Food-Waste
-
-Food waste awareness and reduction tips for the EcoWise SDG 12 Web Design and Development project at NCI..
+- Lighthouse: Performance 100, Accessibility 100, Best Practices 96, SEO 91
+Before and after screenshots are in the Docs folder
