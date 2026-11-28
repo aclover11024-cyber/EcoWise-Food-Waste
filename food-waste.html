@@ -92,7 +92,27 @@
     Reset Checklist
 	</button>
 	<p id="completionMessage" class="text-success mt-3 food-message"></p>
-	
+	<!-- Food waste pledge form with JavaScript validation - Aye Thein Thein Moe -->
+	<h2 class="mt-5 mb-3 food-heading">Take the Food Waste Pledge</h2>
+	<form id="pledgeForm" novalidate>
+		<div class="mb-3">
+			<label for="pledgeName" class="form-label">Your name</label>
+			<input type="text" id="pledgeName" class="form-control">
+			<p id="nameError" class="text-danger"></p>
+		</div>
+		<div class="mb-3">
+			<label for="pledgeEmail" class="form-label">Your email</label>
+			<input type="email" id="pledgeEmail" class="form-control">
+			<p id="emailError" class="text-danger"></p>
+		</div>
+		<div class="mb-3">
+			<label for="pledgeMeals" class="form-label">How many meals will you save from waste each week? (1 to 10)</label>
+			<input type="number" id="pledgeMeals" class="form-control">
+			<p id="mealsError" class="text-danger"></p>
+		</div>
+		<button type="submit" class="btn btn-success">Make my pledge</button>
+		<p id="pledgeSuccess" class="text-success mt-3 food-message"></p>
+	</form>
    <a href="ecoquiz.html" class="btn btn-success mt-4 d-block mx-auto" style="width: fit-content;">Take the Eco Quiz</a>
     </div>
     </main>
@@ -123,7 +143,7 @@
     message.textContent = "";
 }
 }
-		// Run updateProgress every time a checkbox is ticked or unticked
+	// Run updateProgress every time a checkbox is ticked or unticked
 	checkboxes.forEach(function(checkbox) {
     checkbox.addEventListener("change", updateProgress);
 });
