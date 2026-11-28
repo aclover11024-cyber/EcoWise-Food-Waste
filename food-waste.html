@@ -156,6 +156,55 @@
     });
     updateProgress();
 });
+		// Pledge form validation - Aye Thein Thein Moe
+	document.getElementById("pledgeForm").addEventListener("submit", function(event) {
+		// Stop the page from refreshing
+		event.preventDefault();
+
+		// Get what the user typed (trim removes spaces at the start and end)
+		let name = document.getElementById("pledgeName").value.trim();
+		let email = document.getElementById("pledgeEmail").value.trim();
+		let meals = document.getElementById("pledgeMeals").value;
+
+		// Clear any old messages
+		document.getElementById("nameError").textContent = "";
+		document.getElementById("emailError").textContent = "";
+		document.getElementById("mealsError").textContent = "";
+		document.getElementById("pledgeSuccess").textContent = "";
+
+		// This stays true only if every field is correct
+		let isValid = true;
+
+		// Check the name is not empty
+		if (name === "") {
+			document.getElementById("nameError").textContent = "Please enter your name.";
+			isValid = false;
+		}
+
+		// Check the email is not empty and has an @ and a dot
+		if (email === "") {
+			document.getElementById("emailError").textContent = "Please enter your email.";
+			isValid = false;
+		} else if (!email.includes("@") || !email.includes(".")) {
+			document.getElementById("emailError").textContent = "Please enter a valid email, for example name@example.com.";
+			isValid = false;
+		}
+
+		// Check the number is not empty and is between 1 and 10
+		if (meals === "") {
+			document.getElementById("mealsError").textContent = "Please enter a number.";
+			isValid = false;
+		} else if (Number(meals) < 1 || Number(meals) > 10) {
+			document.getElementById("mealsError").textContent = "Please enter a number between 1 and 10.";
+			isValid = false;
+		}
+
+		// If everything is correct, show a thank-you message and clear the form
+		if (isValid) {
+			document.getElementById("pledgeSuccess").textContent = "Thank you, " + name + "! You pledged to save " + meals + " meals from waste each week.";
+			document.getElementById("pledgeForm").reset();
+		}
+	});
 	</script>
     </body>
 	
