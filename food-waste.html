@@ -94,7 +94,7 @@
 	<p id="completionMessage" class="text-success mt-3 food-message"></p>
 	<!-- Food waste pledge form with JavaScript validation - Aye Thein Thein Moe -->
 	<h2 class="mt-5 mb-3 food-heading">Take the Food Waste Pledge</h2>
-	<form id="pledgeForm" novalidate>
+	<form id="pledgeForm" class="food-form" novalidate>
 		<div class="mb-3">
 			<label for="pledgeName" class="form-label">Your name</label>
 			<input type="text" id="pledgeName" class="form-control">
@@ -156,7 +156,7 @@
     });
     updateProgress();
 });
-		// Pledge form validation - Aye Thein Thein Moe
+	// Pledge form validation - Aye Thein Thein Moe
 	document.getElementById("pledgeForm").addEventListener("submit", function(event) {
 		// Stop the page from refreshing
 		event.preventDefault();
