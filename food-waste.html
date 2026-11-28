@@ -10,6 +10,7 @@
 		<link rel="stylesheet" href="food-waste-style.css">
     </head>
 <body>
+	<!-- Navigation bar (same on every page) -->
     <nav class="navbar navbar-expand-lg bg-body-tertiary">  
     <a class="navbar-brand"  href="index.html">EcoWise</a>
     <a class="nav-link me-3" href="index.html">Home</a>
@@ -21,6 +22,7 @@
     <div class="container">
     <h1>Reduce Food Waste</h1>
     <p>Save food, save money, save our planet.</p>
+	<!-- What is food waste: text on the left, picture on the right -->
     <div class="row">
     <div class="col-md-6">
     <h2 class="mt-5 food-heading">What is Food Waste?</h2>
@@ -30,6 +32,7 @@
     <img src="images/foodwaste-attm.jpg" alt="A large pile of discarded fruits, vegetables and bread in a waste container" class="img-fluid food-image">
    </div>
     </div>
+	<!-- Three tip cards -->
     <h2 class="mt-5 mb-3 food-heading">How to Reduce Food Waste</h2>
    <div class="row">
     <div class="col-md-4">
@@ -57,6 +60,7 @@
     </div>
     </div>
     </div>
+	<!-- Food waste checklist with progress bar - Aye Thein Thein Moe -->
 	<h2 class="mt-5 mb-3 food-heading">My Food Waste Reduction Checklist</h2>
 	<div class="form-check mb-3">
 	<input class="form-check-input" type="checkbox" id="planMeals">
@@ -92,34 +96,40 @@
    <a href="ecoquiz.html" class="btn btn-success mt-4 d-block mx-auto" style="width: fit-content;">Take the Eco Quiz</a>
     </div>
     </main>
+	<!-- Footer with author name -->
     <footer class="text-center mt-5 p-3">
         <p>&copy; 2026 EcoWise SDG12 Project</p>
     <p>Page created by: Aye Thein Thein Moe</p>
     </footer>
 	<script>
+	// Checklist script - Aye Thein Thein Moe
 	let progress = document.getElementById("progressCount");
 
 	let checkboxes = document.querySelectorAll('input[type="checkbox"]');
 
+	// Count the ticked checkboxes and update the counter, progress bar and message
 	function updateProgress() {
     let checkedBoxes = document.querySelectorAll('input[type="checkbox"]:checked');
     progress.textContent = checkedBoxes.length;
+	// Work out the percentage and set the progress bar width
 	let percentage = (checkedBoxes.length / checkboxes.length) * 100;
 	document.getElementById("progressBar").style.width = percentage + "%";
 	let message = document.getElementById("completionMessage");
 
+	// Show a message when every checkbox is ticked
 	if (checkedBoxes.length === checkboxes.length) {
-    message.textContent = "Congratulations! You completed all 5 habits!";
+    message.textContent = "Congratulations! You completed all" + checkboxes.length + "habits!";
 } 	else {
     message.textContent = "";
 }
 }
-
+		// Run updateProgress every time a checkbox is ticked or unticked
 	checkboxes.forEach(function(checkbox) {
     checkbox.addEventListener("change", updateProgress);
 });
 
 	updateProgress();
+	// Reset button: untick all checkboxes and update the progress
 	document.getElementById("resetBtn").addEventListener("click", function() {
     checkboxes.forEach(function(checkbox) {
         checkbox.checked = false;
