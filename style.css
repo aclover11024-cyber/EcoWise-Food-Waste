@@ -1,9 +1,80 @@
-h1 {
-	background-color:#245C48;
-	color: #FFFFFF;
-	padding: 20px 40px; 
-	margin: 0;
+/* Dorcas */
+
+/*  Thin Forest Green frame around the viewport */
+body {
+	background-color: #F4F2E1 !important;
+	background-color: #245C48 !important;
+	color: #1F2922;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	padding: 12px;
 }
+
+.page-wrapper {
+	background-color: #F3F1E1 !important;
+	width: 100%; 
+	border-radius: 16px;
+	padding: 10px 0; 
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.hero-symbol {
+	width: 75%;
+	max-width: 520px;
+	height: auto;
+}
+
+
+/* Headings in Forest Green */
+h1, h2, h5 {
+	color: #245C48 ;
+	font-weight: 700;
+}
+
+.card-title {
+	color: #245C48 ;
+	font-weight: 700;
+}
+
+
+/* Amber Buttons */
+.btn-warning {
+	background-color: #D39A2C;
+	border-color: #D39A2C;
+	color: #1F2922;
+	font-weight: 600;
+}
+
+.btn-warning:hover {
+	background-color: #B88320;
+	border-color: #B88320;
+	color: #FFFFFF;
+}
+
+.btn-outline-success {
+  color: #245C48;
+  border-color: #245C48;
+  background-color: #FFFFFF;
+}
+
+.btn-outline-success:hover {
+  background-color: #D39A2C;
+  border-color: #D39A2C;
+  color: #1F2922;
+}
+/*  Cards & Footer inside a Cream Sheet */
+.card {
+	background-color: #FFFFFF;
+	border: 1px solid #D5E2DA;
+	border-radius: 12px;
+}
+
+footer .container {
+	background-color: #FFFFFF;
+	border-color: #245C48 !important;
+	color: #245C48;
+}
+
+/* Artem */
 .site-header {
 	background-color: #245C48;
 	padding: 15px 40px;
@@ -19,12 +90,9 @@ h1 {
 .nav-container {
 	margin-top: 16px;
 }
-body {
-	background-color:#FFFFFF;
-	overflow-x: hidden;
-}
+
 .nav-link {
-	background-color: #245C48;
+	background-color: #97BE8E;
 	color: #FFFFFF;
 	border-radius: 10px;
 	margin-left: 12px; 
@@ -32,7 +100,7 @@ body {
 	font-weight: 600;
 }
 .nav-link:hover {
-	background-color: #1B4536;
+	background-color: #82ab79;
 	color: #FFFFFF;
 }
 .introduction-box {
@@ -44,11 +112,11 @@ body {
 }
 .title {
 	font-weight: 700;
-	font-size: 2.2rem; //*1rem is 16px and 2.2rem equals to 35.2px*//
+	font-size: 2.2rem; /*1rem is 16px and 2.2rem equals to 35.2px*/
 	margin-bottom: 15px;
 }
 .text {
-	font-size: 1.05rem; //*1.05rem is 16.8px*//
+	font-size: 1.05rem; /*1.05rem is 16.8px*/
 	line-height: 1.6;
 	margin: 0;
 }
@@ -131,3 +199,181 @@ body {
 }
 .text-center {
 	color:black;
+}
+
+/* Tenhiz */
+/* Page background */
+.quiz-page {
+    background-color: #F6FAF3;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation bar */
+.quiz-page .navbar {
+    background-color: #245C48 !important;
+    padding: 18px 30px;
+}
+
+.quiz-page .navbar-brand {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.quiz-page .navbar .nav-link {
+    color: white;
+    padding: 10px 16px;
+    border-radius: 10px;
+    margin: 3px;
+}
+
+.quiz-page .navbar .nav-link:hover,
+.quiz-page .navbar .nav-link.active {
+    background-color: #97BE8E;
+    color: #173D2E;
+}
+
+/* Main title */
+.quiz-page main h1 {
+    color: #245C48;
+    font-weight: bold;
+}
+
+.quiz-page main > p {
+    color: #557365;
+    font-size: 18px;
+}
+
+/* Question and results cards */
+.quiz-page #quizSection,
+.quiz-page #resultsSection {
+    background-color: white;
+    border: 1px solid #D5E6D0 !important;
+    border-radius: 20px !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+}
+
+.quiz-page #questionText {
+    color: #245C48;
+    font-weight: bold;
+}
+
+/* Answer boxes */
+.quiz-page .form-check {
+    background-color: #F2F8ED;
+    border: 1px solid #D5E6D0 !important;
+    border-radius: 12px !important;
+    transition: 0.2s;
+}
+
+.quiz-page .form-check:hover {
+    background-color: #E3F2DD;
+    border-color: #97BE8E !important;
+}
+
+/* Selected answer */
+.quiz-page .form-check:has(.form-check-input:checked) {
+    background-color: #D8ECD0;
+    border-color: #245C48 !important;
+}
+
+.quiz-page .form-check-input:checked {
+    background-color: #245C48;
+    border-color: #245C48;
+}
+
+/* Buttons */
+.quiz-page .btn-success {
+    background-color: #245C48;
+    border-color: #245C48;
+    border-radius: 10px;
+    padding: 12px 28px;
+    font-weight: bold;
+}
+
+.quiz-page .btn-success:hover {
+    background-color: #347D60;
+    border-color: #347D60;
+}
+
+/* Final score */
+.quiz-page #finalScore {
+    color: #245C48;
+    font-size: 50px;
+}
+
+/* Footer */
+.quiz-page footer {
+    background-color: #ECF7DF;
+    color: #245C48;
+    margin-top: 40px;
+}
+
+/* Mobile devices */
+@media (max-width: 576px) {
+.quiz-page .navbar {
+    padding: 12px;
+}
+
+.quiz-page #quizSection,
+.quiz-page #resultsSection {
+	padding: 20px !important;
+}
+
+.quiz-page #questionText {
+	font-size: 22px;
+}
+
+/* Aye Thein  */
+/* Green headings */
+.food-heading {
+	color: #245C48;
+	font-weight: bold;
+}
+
+/* Rounded corners on the picture */
+.food-image {
+	border-radius: 20px;
+}
+
+/* Tip cards: pale green box with a green border */
+.food-card {
+	background-color: #ECF7DF;
+	border: 2px solid #97BE8E;
+	border-radius: 20px;
+	margin-bottom: 20px;
+}
+
+/* Card changes colour when the mouse is over it */
+.food-card:hover {
+	background-color: #D4EDC9;
+}
+
+/* Card titles in green */
+.food-card-title {
+	color: #245C48;
+	font-weight: bold;
+}
+
+/* Height of the progress bar */
+.food-progress {
+	height: 20px;
+}
+
+/* Message when all boxes are ticked */
+.food-message {
+	font-weight: bold;
+}
+/* Pledge form: pale green box like the cards */
+.food-form {
+	background-color: #ECF7DF;
+	border: 2px solid #97BE8E;
+	border-radius: 20px;
+	padding: 25px;
+}
+
+/* Green outline when the user clicks into an input box */
+.food-form .form-control:focus {
+	border-color: #245C48;
+	box-shadow: 0 0 0 3px #97BE8E;
+}
